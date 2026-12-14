@@ -1,0 +1,108 @@
+{
+  "label": "baseline",
+  "date": "2026-11-13T16:44:58.866Z",
+  "commit": "cd90e21",
+  "minutes": 10,
+  "symbol": "BTC-USD",
+  "tf": "1m",
+  "summary": {
+    "mainThreadBusyPct": 16.4,
+    "scriptPct": 9.5,
+    "layoutPlusStylePct": 0.7,
+    "fps": 174.4,
+    "slowFramesPerMin": 26.9,
+    "longTasksPerMin": 0,
+    "longTaskMsPerMin": 0,
+    "wsMsgPerSec": 85.3,
+    "wsKBPerSec": 40,
+    "reactCommitsPerSec": 46.1,
+    "heapStartMB": 30.2,
+    "heapEndMB": 48.6,
+    "snapshotMs": [
+      487,
+      559
+    ]
+  },
+  "samples": [
+    {
+      "t": 31,
+      "heapMB": 32.3
+    },
+    {
+      "t": 60,
+      "heapMB": 52.3
+    },
+    {
+      "t": 90,
+      "heapMB": 54.4
+    },
+    {
+      "t": 121,
+      "heapMB": 25.7
+    },
+    {
+      "t": 150,
+      "heapMB": 31.4
+    },
+    {
+      "t": 180,
+      "heapMB": 16.9
+    },
+    {
+      "t": 211,
+      "heapMB": 18.2
+    },
+    {
+      "t": 241,
+      "heapMB": 35
+    },
+    {
+      "t": 270,
+      "heapMB": 35.6
+    },
+    {
+      "t": 300,
+      "heapMB": 33.2
+    },
+    {
+      "t": 330,
+      "heapMB": 18.5
+    },
+    {
+      "t": 360,
+      "heapMB": 39.3
+    },
+    {
+      "t": 390,
+      "heapMB": 24.3
+    },
+    {
+      "t": 420,
+      "heapMB": 38
+    },
+    {
+      "t": 450,
+      "heapMB": 35.3
+    },
+    {
+      "t": 480,
+      "heapMB": 50.6
+    },
+    {
+      "t": 511,
+      "heapMB": 54.5
+    },
+    {
+      "t": 540,
+      "heapMB": 39
+    },
+    {
+      "t": 570,
+      "heapMB": 41.5
+    },
+    {
+      "t": 600,
+      "heapMB": 48.6
+    }
+  ]
+}

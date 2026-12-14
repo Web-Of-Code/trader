@@ -1,0 +1,10 @@
+{
+  "name": "Trader",
+  "tagline": "A local charting terminal on free public market data. No trading.",
+  "platform": "Windows",
+  "stack": "Electron, React, TypeScript, Vite",
+  "licence": "MIT",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}

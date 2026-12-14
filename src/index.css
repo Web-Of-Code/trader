@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #131722;
+  --color-panel: #1e222d;
+  --color-border: #2a2e39;
+  --color-muted: #787b86;
+  --color-text: #d1d4dc;
+  --color-up: #26a69a;
+  --color-down: #ef5350;
+  --color-accent: #2962ff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.cursor-draw,
+.cursor-draw * {
+  cursor: crosshair !important;
+}
+.cursor-grab-drawing,
+.cursor-grab-drawing * {
+  cursor: move !important;
+}
+.cursor-handle,
+.cursor-handle * {
+  cursor: pointer !important;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Trebuchet MS', sans-serif;
+  overflow: hidden;
+}
